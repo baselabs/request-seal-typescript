@@ -1,5 +1,7 @@
 # RequestSeal™ for TypeScript
 
+> **This repository has moved.** Development of `@request-seal/core` continues in [baselabs/request_seal](https://github.com/baselabs/request_seal/tree/main/sdks/typescript), in the `sdks/typescript` directory. Open issues and pull requests there. This repository will be archived read-only with its history, tags and releases; the [crosswalk](https://github.com/baselabs/request_seal/blob/main/sdks/typescript/CROSSWALK.md) maps its releases to the new location.
+
 See the [compatibility contract](docs/reference/compatibility.md) for the 0.x policy,
 stable interfaces, release boundaries, and security fixes.
 
